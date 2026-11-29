@@ -18,7 +18,7 @@ const languageCopy = {
     reserve: 'Tisch reservieren',
     call: 'Jetzt anrufen',
     panelFood: 'Italienisch, Pizza, mediterran und schwäbische Spezialitäten',
-    openingHours: 'Mo-Sa 17:30-22:00, So 11:30-14:00 & 17:30-22:00',
+    openingHours: 'Mo-Sa 17:30-23:00, So 11:30-14:00 & 17:30-23:00, Di Ruhetag',
     aboutLabel: 'Geschichte',
     aboutTitle: 'Italienische Gastlichkeit am Bodensee',
     aboutOne:
